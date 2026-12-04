@@ -1,0 +1,25 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/Catalog/">
+    <Project Path="src/Services/Catalog/Shop.Catalog.Api/Shop.Catalog.Api.csproj" />
+    <Project Path="src/Services/Catalog/Shop.Catalog.Application/Shop.Catalog.Application.csproj" />
+    <Project Path="src/Services/Catalog/Shop.Catalog.Domain/Shop.Catalog.Domain.csproj" />
+    <Project Path="src/Services/Catalog/Shop.Catalog.Infrastructure/Shop.Catalog.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Orders/">
+    <Project Path="src/Services/Orders/Shop.Orders.Api/Shop.Orders.Api.csproj" />
+    <Project Path="src/Services/Orders/Shop.Orders.Application/Shop.Orders.Application.csproj" />
+    <Project Path="src/Services/Orders/Shop.Orders.Domain/Shop.Orders.Domain.csproj" />
+    <Project Path="src/Services/Orders/Shop.Orders.Infrastructure/Shop.Orders.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Payments/">
+    <Project Path="src/Services/Payments/Shop.Payments.Api/Shop.Payments.Api.csproj" />
+    <Project Path="src/Services/Payments/Shop.Payments.Application/Shop.Payments.Application.csproj" />
+    <Project Path="src/Services/Payments/Shop.Payments.Domain/Shop.Payments.Domain.csproj" />
+    <Project Path="src/Services/Payments/Shop.Payments.Infrastructure/Shop.Payments.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Shop.ArchitectureTests/Shop.ArchitectureTests.csproj" />
+  </Folder>
+</Solution>

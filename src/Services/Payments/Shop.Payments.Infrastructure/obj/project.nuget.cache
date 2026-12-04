@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "US+4KcW8GgY=",
+  "success": true,
+  "projectFilePath": "E:\\ai projects\\16\\Shop\\src\\Services\\Payments\\Shop.Payments.Infrastructure\\Shop.Payments.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mohse\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.8\\microsoft.netcore.app.ref.10.0.8.nupkg.sha512",
+    "C:\\Users\\mohse\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.8\\microsoft.windowsdesktop.app.ref.10.0.8.nupkg.sha512",
+    "C:\\Users\\mohse\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.8\\microsoft.aspnetcore.app.ref.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

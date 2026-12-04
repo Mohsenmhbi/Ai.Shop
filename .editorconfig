@@ -1,0 +1,17 @@
+root = true
+
+[*.cs]
+indent_style = space
+indent_size = 4
+
+# Async: missing CancellationToken forwarding is an error
+dotnet_diagnostic.CA2016.severity = error
+
+# Use LoggerMessage for high-performance logging
+dotnet_diagnostic.CA1848.severity = warning
+
+# Not needed in ASP.NET Core
+dotnet_diagnostic.CA2007.severity = none
+
+# Prefer file-scoped namespaces
+csharp_style_namespace_declarations = file_scoped:error
