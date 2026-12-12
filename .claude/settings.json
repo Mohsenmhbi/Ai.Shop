@@ -59,6 +59,16 @@
           { "type": "command", "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"$CLAUDE_PROJECT_DIR/.claude/hooks/build-changed.ps1\"" }
         ]
       }
+    ],
+    "InstructionsLoaded": [
+  {
+    "hooks": [
+      {
+        "type": "command",
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"$CLAUDE_PROJECT_DIR/.claude/hooks/instructions-log.ps1\""
+      }
     ]
+  }
+]
   }
 }
