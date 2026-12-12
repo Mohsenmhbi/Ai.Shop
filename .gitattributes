@@ -1,0 +1,5 @@
+# Normalize text files to LF in the repository; Git converts on checkout per platform.
+* text=auto
+
+# Shell scripts must stay LF or bash fails to run them (CRLF broke the guard hook once).
+*.sh text eol=lf
