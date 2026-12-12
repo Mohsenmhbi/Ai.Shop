@@ -1,0 +1,19 @@
+## .NET build output
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+
+## Local secrets and environment
+.env
+.env.*
+
+## Claude Code: personal and local-only files
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/instructions.log
+
+## Crash dumps
+*.stackdump
