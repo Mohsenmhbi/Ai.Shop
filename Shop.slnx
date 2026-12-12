@@ -24,5 +24,6 @@
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Shop.ArchitectureTests/Shop.ArchitectureTests.csproj" />
+    <Project Path="tests/Shop.Orders.UnitTests/Shop.Orders.UnitTests.csproj" />
   </Folder>
 </Solution>

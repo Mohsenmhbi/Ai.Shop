@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- IDE0005 is only enforced on build when XML docs are generated (dotnet/roslyn#41640). -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- CA1707: Method_Scenario_Expectation test names. -->
+    <NoWarn>$(NoWarn);CS1591;CA1707</NoWarn>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Services\Orders\Shop.Orders.Domain\Shop.Orders.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Services\Orders\Shop.Orders.Application\Shop.Orders.Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+</Project>
